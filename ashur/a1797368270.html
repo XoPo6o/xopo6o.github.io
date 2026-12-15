@@ -45,11 +45,16 @@ html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #0406
 .gem { position: absolute; top: 50%; width: 12px; height: 12px; margin-top: -6px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ffc8c8, #d3182f 55%, #5a0612); box-shadow: 0 0 0 2px #1a0e06; z-index: 2; }
 .gem.l { left: 6px; } .gem.r { right: 6px; }
 #fill { position: relative; margin: 2px 18px; width: 0; max-width: calc(100% - 36px); height: calc(100% - 4px); background: linear-gradient(#fff0a0, #e8a020 60%, #b87810); border-radius: 8px; transition: width .2s; }
+#bar .gem { transform: rotate(45deg); border-radius: 2px; width: 13px; height: 13px; margin-top: -7px; box-shadow: 0 0 0 2px #e2b04a, 0 0 0 4px #1a0e06, 0 0 8px #ff3050; }
+#barw::before, #barw::after { content: ""; position: absolute; bottom: calc(3vh + 4px); width: 34px; height: 14px; background: linear-gradient(90deg, #ffe27a, #a86c0c); clip-path: polygon(0 50%, 40% 0, 100% 30%, 70% 50%, 100% 70%, 40% 100%); }
+#barw::before { left: calc(50% - min(37vw, 220px) - 44px); }
+#barw::after { right: calc(50% - min(37vw, 220px) - 44px); transform: scaleX(-1); }
+#fill { background-image: linear-gradient(#fff0a0, #e8a020 60%, #b87818), repeating-linear-gradient(90deg, rgba(120,60,0,.25) 0 2px, transparent 2px 10px) !important; }
 #pc { color: #ffe9a8; font: 900 clamp(16px, 3vmin, 20px) 'Cinzel', Georgia, serif; margin-top: 6px; text-shadow: 0 2px 0 #04061a; letter-spacing: .1em; }
 #err { color: #e0584a; font: 13px monospace; margin-top: 16px; max-width: 80vw; text-align: center; display: none; position: relative; }
 </style>
-<link id="-gd-engine-icon" rel="icon" type="image/png" href="a1797253090.icon.png" />
-<link rel="apple-touch-icon" href="a1797253090.apple-touch-icon.png"/>
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="a1797368270.icon.png" />
+<link rel="apple-touch-icon" href="a1797368270.apple-touch-icon.png"/>
 
 </head>
 <body>
@@ -58,9 +63,9 @@ html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #0406
 <div id="card"><div id="st">ЗАДУМКА</div><div id="sx"></div><div id="dots"></div></div>
 <div id="hero"></div>
 <div id="barw"><div id="bar"><i class="gem l"></i><i class="gem r"></i><div id="fill"></div></div><div id="pc">0%</div><div id="err"></div></div></div>
-<script src="a1797253090.js"></script>
+<script src="a1797368270.js"></script>
 <script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":true,"executable":"a1797253090","experimentalVK":false,"fileSizes":{"a1797253090.pck":3104224,"a1797253090.wasm":43699190},"focusCanvas":true,"gdextensionLibs":[]};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":true,"executable":"a1797368270","experimentalVK":false,"fileSizes":{"a1797368270.pck":3120080,"a1797368270.wasm":43699190},"focusCanvas":true,"gdextensionLibs":[]};
 const engine = new Engine(GODOT_CONFIG);
 const STORY = [
  ["VII ВЕК ДО Н. Э.", "Ассирия — величайшая держава мира. В 671 году до н. э. царь Асархаддон завоевал даже Египет."],
